@@ -18,7 +18,7 @@ Todo el contenido está en un único archivo `index.html` autocontenido.
 - **Hero** — presentación, perfil y llamadas a la acción.
 - **Sobre mí** — perfil profesional.
 - **Stack tecnológico** — tecnologías por categoría (Backend, Frontend, Bases de datos, Datos · Analítica, Mobile, Sistemas, Seguridad).
-- **Proyectos** — proyectos propios (MedicalRecords, Sistema de Asistencia, Ganadero, Scanner-QR, etc.).
+- **Proyectos** — proyectos propios (MedicalRecords, Sistema de Asistencia, Ganadero, Scanner-QR, Optimus RC, etc.).
 - **Colaboración en equipo** — trabajo profesional en E-GO (Scale II, Gens, PVM) y hackathon (AgroBot).
 - **Experiencia y formación** — trayectoria laboral y académica.
 - **Certificaciones** — 20 certificaciones (Google, Microsoft, IBM y SAS vía Coursera, Cisco, Santander Open Academy, EF SET, etc.).

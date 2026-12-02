@@ -15,6 +15,7 @@
 \usepackage{enumitem}
 \usepackage{xcolor}
 \usepackage{hyperref}
+\usepackage{multicol}
 % ---- Tipografia sans-serif limpia (estilo Helvetica/Arial) ----
 \usepackage{helvet}
 \renewcommand{\familydefault}{\sfdefault}
@@ -62,96 +63,101 @@
 
 %==================== PERFIL ====================
 \section{Perfil profesional}
-Ingeniero en Desarrollo y Gestión de Software al que le apasiona construir y sostener sistemas que resuelven problemas
-reales. Cuento con experiencia profesional desarrollando y dando soporte a \textbf{sistemas empresariales en producción},
-principalmente con \textbf{.NET/C\#, Python, SQL Server y APIs REST}. Disfruto trabajar en equipo, entender el negocio y
-llevar una solución desde el modelo de datos hasta el despliegue en sitio.
-\\[3pt]
-\textbf{Objetivo:} integrarme como \textbf{Desarrollador Junior Full Stack o Backend}, donde pueda aportar en proyectos
-reales, seguir creciendo y profundizar en desarrollo backend, integración de sistemas y calidad del software.
+Ingeniero en Desarrollo y Gestión de Software. Mantengo y amplío \textbf{tres sistemas empresariales en producción}
+(punto de venta e inventario, preventa y facturación CFDI 4.0, control de peso industrial) con \textbf{.NET/C\#, PHP,
+Node.js, SQL Server y MySQL}; mi fuerte es diagnosticar incidencias con los datos reales y corregirlas con cambios
+pequeños y reversibles. \textbf{Objetivo:} integrarme como \textbf{Desarrollador Junior Full Stack o Backend}.
 
 %==================== EXPERIENCIA ====================
 \section{Experiencia profesional}
 
 \entry{E-GO Desarrollo de Software}{Guadalajara, Jal.}{Desarrollador de Software}{Mayo 2026 -- Actualidad}
 \begin{itemize}
-  \item \textbf{Scale II} (control de peso industrial, \textit{en producción y en uso diario en piso de operación}):
-        principal contribuidor de la app Android (Java), asegurando la captura confiable de datos en campo; integración
-        con la aplicación de escritorio .NET/C\#, hardware (Raspberry Pi) y SQL Server.
-  \item \textbf{Gens} (punto de venta + e-commerce): \textit{cliente de gran escala del sector calzado que opera el
-        sistema en múltiples zapaterías}. Amplié funcionalidad usada en la operación diaria contribuyendo al POS en
-        C\#/.NET y a la plataforma web (frontend en Vue.js, servicios en Node.js), incluyendo la integración entre el
-        POS y el e-commerce y la sincronización de catálogo e inventario vía APIs REST.
-  \item \textbf{PVM} (punto de venta móvil, \textit{en uso por varios clientes}): desarrollé la plataforma web en PHP
-        (registro de prospectos y facturación) diseñando el modelo de datos relacional y los servicios consumidos por
-        la app Android, a la que también aporté.
-  \item Mantuve la \textbf{disponibilidad y confiabilidad} de los sistemas: despliegue en sitio, resolución de
-        incidencias, sincronización y respaldo de datos vía APIs REST y optimización de consultas SQL.
-  \item Trabajo en equipo bajo \textbf{Scrum}, con Git y GitHub; documentación técnica de cambios e incidencias.
+  \item \textbf{Gens} (punto de venta, crédito e inventario de una \textit{cadena de zapaterías con varias sucursales}):
+        desarrollo y soporte de punta a punta en C\#/.NET, Node.js, Laravel, Vue y Android (84 commits en el PDV).
+        \begin{itemize}
+          \item Eliminé los folios de venta duplicados en sucursales con varias cajas con una tabla de secuencia y un
+                \textbf{stored procedure atómico} compatible con SQL Server 2008.
+          \item Estabilicé la \textbf{sincronización tienda--nube} (SQL Server local $\leftrightarrow$ MySQL central vía
+                webservice Node.js), corrigiendo fallos que congelaban la carga y descarga de datos durante días.
+          \item Optimicé el backoffice sobre una base de 1.3~GB con \textbf{índices compuestos y FULLTEXT}; las ventas a
+                crédito pasaron de fallar por timeout a completarse en segundos.
+          \item Entregué \textbf{30 cambios en noviembre de 2026} (pedidos de kiosco, salidas de almacén, promociones);
+                en curso: asistente de informes con IA (API de Gemini).
+        \end{itemize}
+  \item \textbf{PVM} (sistema \textit{multiempresa} de preventa, venta en ruta y facturación, 7+ distribuidoras;
+        ago.--nov. 2026): desarrollador full stack en PHP/CodeIgniter y MySQL.
+        \begin{itemize}
+          \item Integré la \textbf{facturación CFDI 4.0}: de prueba de concepto a servicio con folio consecutivo, timbrado
+                y cancelación vía PAC (SOAP), XML y PDF, configurable de pruebas a producción sin tocar código.
+          \item Corregí saldos de clientes que se calculaban de tres formas distintas y reparé los datos históricos con
+                scripts SQL; inventario confiable con reversa al cancelar folios y bitácora de movimientos.
+          \item Reportes PDF nuevos: liquidación de chofer, margen, comisión, gastos y clientes no visitados.
+        \end{itemize}
+  \item \textbf{Scale II} (control de peso industrial, \textit{en uso diario en piso de operación}): principal
+        contribuidor de la app Android (Java); integración con el escritorio .NET/C\#, Raspberry Pi y SQL Server.
+  \item Diagnóstico con scripts de solo lectura y despliegues reversibles; \textbf{Scrum}, Git, GitHub y documentación.
 \end{itemize}
 
 \entry{E-GO Desarrollo de Software}{Guadalajara, Jal.}{Becario de Desarrollo de Software}{Enero -- Abril 2026}
 \begin{itemize}
-  \item Participé en el desarrollo del sistema de control de peso e integré la comunicación entre la app de escritorio,
-        la app móvil y Raspberry Pi (Python, .NET, SQL Server, Android Studio); apoyé en pruebas y documentación.
+  \item Sistema de control de peso: integré escritorio, app móvil y Raspberry Pi (Python, .NET, SQL Server, Android).
 \end{itemize}
 
 \entry{VirtuaMX}{Durango, México}{Becario en Desarrollo Web}{Mayo -- Agosto 2024}
 \begin{itemize}
-  \item Diseñé y desarrollé un \textbf{sitio web corporativo con WordPress y Elementor} para un cliente: maquetación responsiva de las páginas (inicio, servicios, nosotros y contacto) alineada a la identidad de la marca.
-  \item Integré formularios de contacto y chat de WhatsApp, apliqué SEO básico y realicé pruebas en distintos dispositivos y navegadores hasta la publicación del sitio.
+  \item \textbf{Sitio web corporativo con WordPress y Elementor} para un cliente: maquetación responsiva, formularios, chat de WhatsApp, SEO básico y pruebas hasta su publicación.
 \end{itemize}
 
 %==================== PROYECTOS ====================
 \section{Proyectos destacados}
 \begin{itemize}
-  \item \textbf{MedicalRecords} (propio): sistema de expedientes médicos en C\#/.NET con SQL Server. Autor único;
-        arquitectura por capas (presentación, lógica de negocio y acceso a datos), modelo relacional normalizado,
-        pruebas automatizadas y documentación técnica.
-  \item \textbf{Sistema de Asistencia} (PHP/MySQL): control de asistencia con roles y autenticación, registro por QR y
-        huella, diseño del modelo de datos relacional y reportes exportables.
+  \item \textbf{MedicalRecords} (propio): expedientes médicos para una clínica privada en \textbf{ASP.NET Core 8 + Blazor
+        Server}, EF Core y SQL Server. Autor único; Clean Architecture, Identity con roles, auditoría, PDF de recetas,
+        edición de escritorio (WebView2) y 45 pruebas unitarias.
+  \item \textbf{Sistema de Asistencia} (PHP/MySQL): roles, registro por QR y huella, modelo relacional y reportes.
         \href{https://github.com/Emmanuel121003/Asistencia}{github.com/Emmanuel121003/Asistencia}
-  \item \textbf{Sistema Ganadero} (Python/Flask/SQLite): registro de ganado con exportación a Excel y PDF.
-        \href{https://github.com/Emmanuel121003/Sistema_Ganado_Interactivo}{github.com/…/Sistema\_Ganado\_Interactivo}
-  \item \textbf{Scanner-QR} (React Native/Expo) y \textbf{AgroBot} (IoT + IA en equipo: Arduino, Firebase, Google Vertex AI).
+  \item \textbf{Sistema Ganadero} (Python/Flask), \textbf{Scanner-QR} (React Native) y \textbf{AgroBot} (IoT + IA en equipo).
 \end{itemize}
 
 %==================== EDUCACIÓN ====================
 \section{Educación}
 \textbf{Ingeniería en Desarrollo y Gestión de Software} --- Universidad Tecnológica de Rodeo \hfill {\color{muted}\small 2024 -- 2026}\\[3pt]
-\textbf{TSU en Tecnologías de la Información} (Desarrollo de Software Multiplataforma) --- Universidad Tecnológica de Rodeo \hfill {\color{muted}\small 2022 -- 2024}
+\textbf{TSU en Tecnologías de la Información} (Multiplataforma) --- Universidad Tecnológica de Rodeo \hfill {\color{muted}\small 2022 -- 2024}
 
 %==================== HABILIDADES ====================
 \section{Habilidades técnicas}
 \textit{Nivel: A = avanzado, I = intermedio, B = básico.}
 \begin{itemize}
-  \item \textbf{Stack principal:} C\#/.NET, SQL Server, Java, APIs REST, Git \textit{(A)}; ASP.NET Web API, Node.js \textit{(I)}.
-  \item \textbf{Backend:} C\#/.NET, PHP, Java \textit{(A)}; Python, ASP.NET Web API, Node.js/Express, APIs REST, Flask \textit{(I)}; Laravel, MVC \textit{(B)}.
-  \item \textbf{Frontend:} JavaScript, HTML5, CSS3 \textit{(I)}; Vue.js, TypeScript \textit{(I)}; React, Tailwind \textit{(B)}.
-  \item \textbf{Bases de datos:} SQL Server, MySQL \textit{(A)}; SQLite \textit{(I)}; PostgreSQL, MongoDB \textit{(B)}.
-  \item \textbf{Móvil:} Java / Android \textit{(A)}; React Native, Expo, Android Studio \textit{(I)}.
-  \item \textbf{Datos y BI:} Power BI, DAX, modelado de datos, ETL/Power Query \textit{(I)}; visualización de datos, limpieza y preparación de datos, Excel para análisis \textit{(B)}.
-  \item \textbf{Sistemas y herramientas:} Git, GitHub \textit{(A)}; Postman, Scrum/Kanban \textit{(I)}; Linux/Raspberry Pi, Windows Server \textit{(B)}.
-  \item \textbf{Ciberseguridad:} fundamentos de ciberseguridad, ethical hacking / pentesting con Kali Linux, Wireshark, Metasploit y OpenVAS, análisis de tráfico de red, respuesta a incidentes, ISO 27001 \textit{(B)}.
-  \item \textbf{Otros:} IoT (Arduino/ESP8266), Google Vertex AI \textit{(B)}.
+  \item \textbf{Stack principal:} C\#/.NET, PHP, SQL Server, MySQL, APIs REST, Git \textit{(A)}; Node.js, Laravel, Vue.js \textit{(I)}.
+  \item \textbf{Backend:} C\#/.NET (WinForms, ASP.NET Core), PHP (CodeIgniter), Java \textit{(A)}; Node.js/Express, Laravel, ASP.NET Web API, Blazor, Entity Framework, Python/Flask, CFDI 4.0 vía PAC \textit{(I)}.
+  \item \textbf{Frontend:} JavaScript, HTML5, CSS3, Vue.js, Bootstrap, jQuery, TypeScript \textit{(I)}; React, Tailwind \textit{(B)}.
+  \item \textbf{Bases de datos:} SQL Server (T-SQL, stored procedures), MySQL/MariaDB, índices y optimización de consultas \textit{(A)}; SQLite \textit{(I)}; PostgreSQL, MongoDB \textit{(B)}.
+  \item \textbf{Móvil:} Java / Android \textit{(A)}; React Native, Expo, Android Studio \textit{(I)}; Flutter \textit{(B)}.
+  \item \textbf{Datos y BI:} Power BI, DAX, modelado de datos, ETL/Power Query \textit{(I)}; visualización y limpieza de datos \textit{(B)}.
+  \item \textbf{Sistemas y herramientas:} Git, GitHub \textit{(A)}; Postman, Scrum/Kanban \textit{(I)}; Linux/Raspberry Pi, Windows Server, nginx \textit{(B)}.
+  \item \textbf{Ciberseguridad y otros:} ethical hacking (Kali Linux, Wireshark, Metasploit, OpenVAS), ISO 27001, IoT (ESP32, Arduino), Vertex AI \textit{(B)}.
 \end{itemize}
 
 %==================== CERTIFICACIONES ====================
 \section{Certificaciones}
+{\small
+\begin{multicols}{2}
 \begin{itemize}[itemsep=1pt]
-  \item Ciberseguridad de Google (Certificado profesional, 8 cursos) --- Google/Coursera
-  \item Ethical Hacking with Open Source Tools (Certificado profesional, 6 cursos) --- IBM/Coursera
-  \item Microsoft Power BI Data Analyst (Certificado profesional, 8 cursos) --- Microsoft/Coursera
-  \item Foundations of Cloud Analytics (Programa especializado, 4 cursos) --- SAS y Microsoft/Coursera
-  \item Artificial Intelligence Fundamentals --- IBM \hfill\textbullet\hfill Cybersecurity Fundamentals --- IBM
-  \item Python Essentials 1 y 2 --- Cisco \hfill\textbullet\hfill SQL y Bases de Datos desde Cero --- Udemy
-  \item Introducción a la Ciencia de Datos --- Santander Open Academy \hfill\textbullet\hfill Internet de las Cosas (IoT) --- Santander Open Academy
-  \item Seguridad digital --- Santander Open Academy \hfill\textbullet\hfill Microsoft Copilot / IA y Productividad --- Santander Open Academy
-  \item EF SET English Certificate --- Nivel B2 (59/100)
+  \item Ciberseguridad de Google --- Google
+  \item Ethical Hacking with Open Source Tools --- IBM
+  \item Microsoft Power BI Data Analyst --- Microsoft
+  \item Foundations of Cloud Analytics --- SAS / Microsoft
+  \item AI y Cybersecurity Fundamentals --- IBM
+  \item Python Essentials 1 y 2 --- Cisco
+  \item SQL y Bases de Datos desde Cero --- Udemy
+  \item Ciencia de Datos, IoT y más --- Santander
+  \item EF SET English --- Nivel B2 (59/100)
 \end{itemize}
+\end{multicols}}
 
 %==================== IDIOMAS ====================
 \section{Idiomas}
-\textbf{Español:} nativo. \qquad \textbf{Inglés:} B2 (Intermedio alto), respaldado por certificado EF SET; en desarrollo continuo.
+\textbf{Español:} nativo. \qquad \textbf{Inglés:} B2 (Intermedio alto), certificado EF SET.
 
 \end{document}
