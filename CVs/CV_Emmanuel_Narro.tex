@@ -16,6 +16,7 @@
 \usepackage{xcolor}
 \usepackage{hyperref}
 \usepackage{multicol}
+\usepackage{needspace}
 % ---- Tipografia sans-serif limpia (estilo Helvetica/Arial) ----
 \usepackage{helvet}
 \renewcommand{\familydefault}{\sfdefault}
@@ -40,6 +41,7 @@
 
 % ---- Entrada de experiencia ----
 \newcommand{\entry}[4]{%
+  \Needspace{6\baselineskip}%
   \textbf{#1} \hfill {\color{muted}#2}\\[1pt]
   {\color{accent}#3} \hfill {\color{muted}\itshape #4}\\[3pt]
 }
@@ -74,7 +76,7 @@ pequeños y reversibles. \textbf{Objetivo:} integrarme como \textbf{Desarrollado
 \entry{E-GO Desarrollo de Software}{Guadalajara, Jal.}{Desarrollador de Software}{Mayo 2026 -- Actualidad}
 \begin{itemize}
   \item \textbf{Gens} (punto de venta, crédito e inventario de una \textit{cadena de zapaterías con varias sucursales}):
-        desarrollo y soporte de punta a punta en C\#/.NET, Node.js, Laravel, Vue y Android (84 commits en el PDV).
+        desarrollo y soporte de punta a punta en C\#/.NET, Node.js, Laravel, Vue y Android (98 commits en el PDV).
         \begin{itemize}
           \item Eliminé los folios de venta duplicados en sucursales con varias cajas con una tabla de secuencia y un
                 \textbf{stored procedure atómico} compatible con SQL Server 2008.
@@ -82,20 +84,26 @@ pequeños y reversibles. \textbf{Objetivo:} integrarme como \textbf{Desarrollado
                 webservice Node.js), corrigiendo fallos que congelaban la carga y descarga de datos durante días.
           \item Optimicé el backoffice sobre una base de 1.3~GB con \textbf{índices compuestos y FULLTEXT}; las ventas a
                 crédito pasaron de fallar por timeout a completarse en segundos.
-          \item Entregué \textbf{30 cambios en noviembre de 2026} (pedidos de kiosco, salidas de almacén, promociones);
-                en curso: asistente de informes con IA (API de Gemini).
+          \item Entregué \textbf{30 cambios en noviembre de 2026} (pedidos de kiosco, salidas de almacén, promociones)
+                y, en diciembre, una \textbf{bitácora de auditoría} de entradas y salidas; en curso: asistente de informes con IA (API de Gemini).
         \end{itemize}
   \item \textbf{PVM} (sistema \textit{multiempresa} de preventa, venta en ruta y facturación, 7+ distribuidoras;
-        ago.--nov. 2026): desarrollador full stack en PHP/CodeIgniter y MySQL.
+        desde ago. 2026): desarrollador full stack en PHP/CodeIgniter y MySQL.
         \begin{itemize}
           \item Integré la \textbf{facturación CFDI 4.0}: de prueba de concepto a servicio con folio consecutivo, timbrado
                 y cancelación vía PAC (SOAP), XML y PDF, configurable de pruebas a producción sin tocar código.
           \item Corregí saldos de clientes que se calculaban de tres formas distintas y reparé los datos históricos con
                 scripts SQL; inventario confiable con reversa al cancelar folios y bitácora de movimientos.
-          \item Reportes PDF nuevos: liquidación de chofer, margen, comisión, gastos y clientes no visitados.
+          \item Reportes PDF (liquidación de chofer, margen, comisión) y \textbf{dashboard} con presupuesto contra venta real por chofer.
         \end{itemize}
-  \item \textbf{Scale II} (control de peso industrial, \textit{en uso diario en piso de operación}): principal
-        contribuidor de la app Android (Java); integración con el escritorio .NET/C\#, Raspberry Pi y SQL Server.
+  \item \textbf{Scale II} (control de peso industrial, \textit{en uso diario en piso de operación}): quien más commits
+        aporta en la app Android (Java, 53) y en el escritorio y API .NET/C\# (59), con Raspberry Pi.
+        \begin{itemize}
+          \item Preparé la \textbf{versión 2.1.0} (dic. 2026): interfaz renovada en escritorio y Android, y reportes de
+                compras y proveedores con gráficas, Excel y PDF.
+          \item \textbf{Migraciones de SQL Server} versionadas, con respaldo previo y reversión ante fallos.
+          \item \textbf{Panel web central} (PHP/MySQL) que recibe por lotes los datos de cada báscula, sin duplicarlos.
+        \end{itemize}
   \item Diagnóstico con scripts de solo lectura y despliegues reversibles; \textbf{Scrum}, Git, GitHub y documentación.
 \end{itemize}
 
@@ -117,13 +125,15 @@ pequeños y reversibles. \textbf{Objetivo:} integrarme como \textbf{Desarrollado
         edición de escritorio (WebView2) y 45 pruebas unitarias.
   \item \textbf{Sistema de Asistencia} (PHP/MySQL): roles, registro por QR y huella, modelo relacional y reportes.
         \href{https://github.com/Emmanuel121003/Asistencia}{github.com/Emmanuel121003/Asistencia}
+  \item \textbf{Inicio Canales} (open source, Java): launcher para \textbf{Android TV} sin dependencias, de unos 36 KB, en español e inglés.
+        \href{https://github.com/Emmanuel121003/inicio-canales}{github.com/Emmanuel121003/inicio-canales}
   \item \textbf{Sistema Ganadero} (Python/Flask), \textbf{Scanner-QR} (React Native) y \textbf{AgroBot} (IoT + IA en equipo).
 \end{itemize}
 
 %==================== EDUCACIÓN ====================
 \section{Educación}
-\textbf{Ingeniería en Desarrollo y Gestión de Software} --- Universidad Tecnológica de Rodeo \hfill {\color{muted}\small 2024 -- 2026}\\[3pt]
-\textbf{TSU en Tecnologías de la Información} (Multiplataforma) --- Universidad Tecnológica de Rodeo \hfill {\color{muted}\small 2022 -- 2024}
+\textbf{Ingeniería en Desarrollo y Gestión de Software} --- Univ. Tecnológica de Rodeo \hfill {\color{muted}\small 2024 -- 2026}\\[3pt]
+\textbf{TSU en Tecnologías de la Información} (Multiplataforma) --- Univ. Tecnológica de Rodeo \hfill {\color{muted}\small 2022 -- 2024}
 
 %==================== HABILIDADES ====================
 \section{Habilidades técnicas}

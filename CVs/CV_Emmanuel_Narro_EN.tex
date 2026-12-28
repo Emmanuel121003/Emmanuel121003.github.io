@@ -14,6 +14,7 @@
 \usepackage{xcolor}
 \usepackage{hyperref}
 \usepackage{multicol}
+\usepackage{needspace}
 \usepackage{helvet}
 \renewcommand{\familydefault}{\sfdefault}
 \usepackage{microtype}
@@ -34,6 +35,7 @@
 \setlength{\parindent}{0pt}
 
 \newcommand{\entry}[4]{%
+  \Needspace{6\baselineskip}%
   \textbf{#1} \hfill {\color{muted}#2}\\[1pt]
   {\color{accent}#3} \hfill {\color{muted}\itshape #4}\\[3pt]
 }
@@ -68,7 +70,7 @@ my strength is diagnosing incidents with the real data and fixing them with smal
 \entry{E-GO Desarrollo de Software}{Guadalajara, Mexico}{Software Developer}{May 2026 -- Present}
 \begin{itemize}
   \item \textbf{Gens} (point of sale, credit and inventory for a \textit{shoe-store chain with several branches}):
-        end-to-end development and support in C\#/.NET, Node.js, Laravel, Vue and Android (84 commits on the POS).
+        end-to-end development and support in C\#/.NET, Node.js, Laravel, Vue and Android (98 commits on the POS).
         \begin{itemize}
           \item Eliminated duplicate sale folios in branches with several registers using a sequence table and an
                 \textbf{atomic stored procedure} compatible with SQL Server 2008.
@@ -76,10 +78,10 @@ my strength is diagnosing incidents with the real data and fixing them with smal
                 Node.js web service), fixing failures that froze uploads and downloads for days.
           \item Optimized the backoffice over a 1.3~GB database with \textbf{composite and FULLTEXT indexes}; credit
                 sales went from timing out to completing in seconds.
-          \item Shipped \textbf{30 changes in November 2026} (kiosk orders, warehouse transfers, promotions); in
-                progress: an AI reporting assistant (Gemini API).
+          \item Shipped \textbf{30 changes in November 2026} (kiosk orders, warehouse transfers, promotions)
+                and, in December, an \textbf{audit log} for stock entries and exits; in progress: an AI reporting assistant (Gemini API).
         \end{itemize}
-  \item \textbf{PVM} (\textit{multi-company} pre-sale, route-sales and invoicing system, 7+ distributors; Aug--Nov 2026):
+  \item \textbf{PVM} (\textit{multi-company} pre-sale, route-sales and invoicing system, 7+ distributors; since Aug 2026):
         full-stack developer in PHP/CodeIgniter and MySQL.
         \begin{itemize}
           \item Integrated \textbf{CFDI 4.0 e-invoicing}: from proof of concept to a service with sequential folios,
@@ -87,10 +89,16 @@ my strength is diagnosing incidents with the real data and fixing them with smal
                 code changes.
           \item Fixed customer balances that were computed three different ways and repaired historical data with SQL
                 scripts; reliable inventory with reversal on cancelled folios and a movement log.
-          \item New PDF reports: driver settlement, margin, commission, expenses and unvisited customers.
+          \item PDF reports (driver settlement, margin, commission) and a \textbf{dashboard} with budget versus actual sales per driver.
         \end{itemize}
-  \item \textbf{Scale II} (industrial weight control, \textit{used daily on the operations floor}): lead contributor to
-        the Android app (Java); integration with the .NET/C\# desktop app, Raspberry Pi and SQL Server.
+  \item \textbf{Scale II} (industrial weight control, \textit{used daily on the operations floor}): top contributor by
+        commits on the Android app (Java, 53) and the .NET/C\# desktop app and API (59); Raspberry Pi and SQL Server integration.
+        \begin{itemize}
+          \item Prepared \textbf{version 2.1.0} (Dec 2026): renewed desktop and Android interfaces, and purchasing and
+                supplier reports with charts, Excel and PDF.
+          \item Versioned, idempotent \textbf{SQL Server migrations} with prior backup and rollback on failure.
+          \item \textbf{Central web dashboard} (PHP/MySQL) that receives each scale's data in batches.
+        \end{itemize}
   \item Read-only diagnostic scripts and reversible deployments; \textbf{Scrum}, Git, GitHub and documentation.
 \end{itemize}
 
@@ -112,13 +120,15 @@ my strength is diagnosing incidents with the real data and fixing them with smal
         PDFs, WebView2 desktop edition and 45 unit tests.
   \item \textbf{Attendance System} (PHP/MySQL): roles, QR and fingerprint check-in, relational model and reports.
         \href{https://github.com/Emmanuel121003/Asistencia}{github.com/Emmanuel121003/Asistencia}
+  \item \textbf{Inicio Canales} (open source, Java): dependency-free \textbf{Android TV} launcher, about 36 KB, in Spanish and English.
+        \href{https://github.com/Emmanuel121003/inicio-canales}{github.com/Emmanuel121003/inicio-canales}
   \item \textbf{Livestock Management} (Python/Flask), \textbf{Scanner-QR} (React Native) and \textbf{AgroBot} (team IoT + AI).
 \end{itemize}
 
 %==================== EDUCATION ====================
 \section{Education}
-\textbf{B.Eng. in Software Development and Management} --- Universidad Tecnológica de Rodeo \hfill {\color{muted}\small 2024 -- 2026}\\[3pt]
-\textbf{Associate Degree (TSU) in Information Technologies} (Multiplatform) --- Universidad Tecnológica de Rodeo \hfill {\color{muted}\small 2022 -- 2024}
+\textbf{B.Eng. in Software Development and Management} --- Univ. Tecnológica de Rodeo \hfill {\color{muted}\small 2024 -- 2026}\\[3pt]
+\textbf{Associate Degree (TSU) in Information Technologies} (Multiplatform) --- Univ. Tecnológica de Rodeo \hfill {\color{muted}\small 2022 -- 2024}
 
 %==================== SKILLS ====================
 \section{Technical Skills}
